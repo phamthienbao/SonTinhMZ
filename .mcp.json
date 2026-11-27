@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "rpgmaker-companion": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Volumes/SSD_1TB/Projects/rpgmaker-mz-companion-mcp/dist/index.js",
+        "--project",
+        ".",
+        "--tools",
+        "analysis,balance,maintenance"
+      ],
+      "env": {}
+    }
+  }
+}

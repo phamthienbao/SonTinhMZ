@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "rpgmaker-mz-mcp": {
+      "source": {
+        "source": "github",
+        "repo": "Redseb/rpgmaker-mz-mcp"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "rpgmaker-mz@rpgmaker-mz-mcp": true
+  }
+}
