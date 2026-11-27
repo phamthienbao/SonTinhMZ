@@ -23,5 +23,6 @@ null,
 {"id":21,"expanded":false,"name":"Resident House 1","order":16,"parentId":13,"scrollX":715,"scrollY":442.5},
 {"id":22,"expanded":true,"name":"Major House - Floor 1","order":13,"parentId":13,"scrollX":715,"scrollY":450.5,"quick":false},
 {"id":23,"expanded":false,"name":"Resident House 1","order":15,"parentId":13,"scrollX":715,"scrollY":442.5,"quick":false},
-{"id":24,"expanded":false,"name":"BaviTown","order":24,"parentId":0,"scrollX":715,"scrollY":442.5}
+{"id":24,"expanded":false,"name":"BaviTown","order":24,"parentId":0,"scrollX":715,"scrollY":442.5},
+{"id":25,"expanded":false,"name":"BaviTown - Nhà dân","order":25,"parentId":24,"scrollX":0,"scrollY":0}
 ]

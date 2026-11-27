@@ -7,3 +7,7 @@ js/plugins/KB_Localization.js
 # Claude Code: file riêng từng người
 .claude/settings.local.json
 .claude/.mcp.json
+
+# MCP server working files (backups, stamps)
+.mcp-backups/
+.mcp-stamps/
