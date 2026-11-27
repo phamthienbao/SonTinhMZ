@@ -1,13 +1,13 @@
 {
+  "enabledPlugins": {
+    "rpgmaker-mz@rpgmaker-mz-mcp": true
+  },
   "extraKnownMarketplaces": {
     "rpgmaker-mz-mcp": {
       "source": {
-        "source": "github",
-        "repo": "Redseb/rpgmaker-mz-mcp"
+        "source": "directory",
+        "path": "/Volumes/SSD_1TB/Projects/rpgmaker-mz-mcp"
       }
     }
-  },
-  "enabledPlugins": {
-    "rpgmaker-mz@rpgmaker-mz-mcp": true
   }
 }
